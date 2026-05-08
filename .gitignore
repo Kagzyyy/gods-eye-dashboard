@@ -1,0 +1,49 @@
+# Environment variables — never commit secrets
+backend/.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+env/
+.env/
+pip-*.txt
+
+# ML model caches (large — user downloads on first run)
+backend/chroma_db/
+*.bin
+*.safetensors
+*.ot
+.cache/
+~/.cache/huggingface/
+
+# SQLite database
+backend/*.db
+backend/*.sqlite
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Claude Code internals
+.claude/projects/
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+uvicorn.log

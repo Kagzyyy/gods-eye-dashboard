@@ -1,0 +1,16 @@
+# Heavy ML dependencies — install separately:
+#   pip install -r ml_requirements.txt
+#
+# Download sizes (approximate):
+#   sentence-transformers  ~80 MB model (all-MiniLM-L6-v2)
+#   transformers + torch   ~420 MB model (ProsusAI/finbert)
+#   chromadb               ~10 MB (local vector DB, no model)
+#   yfinance               ~1 MB (market data fetcher)
+#
+# All degrade gracefully — the app works without these installed.
+
+sentence-transformers>=2.5.1
+transformers>=4.37.0
+torch>=2.1.0
+chromadb>=0.4.22
+yfinance>=0.2.36
